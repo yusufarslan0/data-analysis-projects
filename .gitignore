@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.vscode/
+
+# Olist datasets
+projects/olist-ecommerce-analysis/data/raw/*
+projects/olist-ecommerce-analysis/data/processed/*
+
+# Keep data directories
+!projects/olist-ecommerce-analysis/data/raw/.gitkeep
+!projects/olist-ecommerce-analysis/data/processed/.gitkeep
